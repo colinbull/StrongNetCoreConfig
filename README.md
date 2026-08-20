@@ -4,6 +4,8 @@ True strongly type Net core configuration access. This simple library, provides 
 
 **Note** this project doesn't actually add anything that wasn't already there in the F# + netcore ecosystem. It just ties together a few concepts. 
 
+**Prerequisite**: This library depends on [FSharp.Data](https://github.com/fsprojects/FSharp.Data). You must add a reference to the FSharp.Data NuGet package (version 3.4.0 or higher for .NET Core 3.0+), as the `JsonProvider` type is provided by this package. Without a proper FSharp.Data reference, compilation will fail with `[FS1108] The type 'String' is required here and is unavailable`.
+
 Currently, no NuGet pacakage is available, but the actual extension is only a single file which can be referenced using [Paket](https://github.com/fsprojects/Paket), 
 
     github colinbull/StrongNetCoreConfig src/StrongConfigurationExtensions.fs
